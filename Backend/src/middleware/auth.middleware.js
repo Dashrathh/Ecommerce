@@ -2,7 +2,7 @@ import jwt from "jsonwebtoken";
 import dotenv from "dotenv";
 
 dotenv.config();
-const authrization = (req, res, next) => {
+const authorization = (req, res, next) => {
   try {
     const authHeader = req.headers.authorization;
 
@@ -21,4 +21,4 @@ const authrization = (req, res, next) => {
   }
 };
 
-export default authrization;
+export default authorization;

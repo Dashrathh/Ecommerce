@@ -62,7 +62,7 @@ const LoginUser = async (req, res) => {
     // generate refresuToken
 
     const refreshToken = jwt.sign(
-      { id: user.id },
+      { id: user.id },  
       process.env.REFRESH_TOKEN_SECRET,
       { expiresIn: "7d" },
     );
